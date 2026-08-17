@@ -1,0 +1,43 @@
+Name: ALICE_2025_I3082656
+Year: 2025
+Summary: <A one-line informative ALICE_2025_I3082656 headline>
+Experiment: ALICE
+Collider: LHC
+InspireID: 3082656
+Status: UNVALIDATED NOHEPDATA SINGLEWEIGHT UNPHYSICAL
+Reentrant: true
+Authors:
+ - Your Name <your@email.address>
+References:
+ - 'Example: Eur.Phys.J. C76 (2016) no.7, 392'
+ - 'Example: DOI:10.1140/epjc/s10052-016-4184-8'
+ - 'Example: arXiv:1605.03814'
+#RunInfo: <Describe event types, cuts, and other general generator config tips.>
+#Beams: [p+, p+]
+#Energies: [[6500,6500]]
+#Luminosity_fb: 139.0
+Description:
+  'A brief description of what is measured and what it is useful for.
+   Use LaTeX for maths, e.g. $p_\mathrm{T} > 50~\mathrm{GeV}$.'
+ValidationInfo:
+  'A description of the process used to validate the Rivet code against
+  the original experimental analysis. Cut-flow tables and similar information
+  are welcome'
+#ReleaseTests:
+# - $A my-hepmc-prefix :MODE=some_rivet_flag
+Keywords: []
+BibKey: ALICE:2025ytq
+BibTeX: '@article{ALICE:2025ytq,
+    author = "Abualrob, Ibrahim Jaser and others",
+    collaboration = "ALICE",
+    title = "{Multiplicity dependence of two-particle angular correlations of identified particles in pp collisions at $\mathbf{\sqrt{s} = 13}$ TeV}",
+    eprint = "2511.10399",
+    archivePrefix = "arXiv",
+    primaryClass = "nucl-ex",
+    reportNumber = "CERN-EP-2025-253",
+    month = "11",
+    year = "2025"
+}'
+ToDo:
+ - Implement the analysis, test it, remove this ToDo, and mark as VALIDATED :-)
+
